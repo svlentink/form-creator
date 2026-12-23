@@ -1,4 +1,4 @@
-FROM node AS build
+FROM docker.io/node AS build
 
 # actual building process
 WORKDIR /app
